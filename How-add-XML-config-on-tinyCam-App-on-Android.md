@@ -1,3 +1,8 @@
+## Before use
+Works only with [tinyCam](https://play.google.com/store/apps/details?id=com.alexvas.dvr) or [tinyCam PRO](https://play.google.com/store/apps/details?id=com.alexvas.dvr.pro) on Android.
+
+You must have [Xiaomi-Dafang-Hacks](https://github.com/EliasKotlyar/Xiaomi-Dafang-Hacks) software and installing the Current [Xiaomi Dafang API](https://github.com/kszere/Xiaomi-Dafang-API/wiki/Add-Current-Xiaomi-Dafang-API-on-Camera) on Dafang Camera.
+
 ## Instruction
 1. [Download](https://raw.githubusercontent.com/kszere/Xiaomi-Dafang-API/master/tinyCam/custom_vendors.xml) configuration file.
 2. Open App and go to Settings -> Developer settings -> Custom brands XML file -> (select file "custom_vendors.xml")
