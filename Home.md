@@ -1,4 +1,3 @@
-![Xiaomi Dafang](https://raw.githubusercontent.com/kszere/Xiaomi-Dafang-API/master/Assets/product.jpg)
 ## Before use Xiaomi Dafang API
 This API based and works with [Xiaomi-Dafang-Hacks](https://github.com/EliasKotlyar/Xiaomi-Dafang-Hacks).
 
