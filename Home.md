@@ -4,7 +4,7 @@ This API based and works with [Xiaomi-Dafang-Hacks](https://github.com/EliasKotl
 Please installing the Current Dafang Hacks Custom Firmware from [EliasKotlyar/Xiaomi-Dafang-Hacks](https://github.com/EliasKotlyar/Xiaomi-Dafang-Hacks/blob/master/hacks/install_cfw.md) Repository.
 
 ## Table of Contents
-[Installing the Current Xiaomi Dafang API on Camera](https://github.com/kszere/Xiaomi-Dafang-API/wiki/Add-Current-Xiaomi-Dafang-API-on-Camera)
+[How add Xiaomi Dafang API on Camera](https://github.com/kszere/Xiaomi-Dafang-API/wiki/How-add-Xiaomi-Dafang-API-on-Camera)
 
 [How add XML config on tinyCam App on Android](https://github.com/kszere/Xiaomi-Dafang-API/wiki/How-add-XML-config-on-tinyCam-App-on-Android)
 
